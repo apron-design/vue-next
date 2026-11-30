@@ -50,6 +50,7 @@ export default defineConfig({
             { text: 'AdBadge', link: '/components/badge' },
             { text: 'AdButton', link: '/components/button' },
             { text: 'AdCard', link: '/components/card' },
+            { text: 'AdCalendar', link: '/components/calendar' },
             { text: 'AdCascader', link: '/components/cascader' },
             { text: 'AdCheckbox', link: '/components/checkbox' },
             { text: 'AdCollapse', link: '/components/collapse' },

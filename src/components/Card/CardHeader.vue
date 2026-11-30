@@ -1,10 +1,10 @@
 <template>
   <div :class="classes" v-bind="$attrs">
-    <div v-if="title || $slots.title" class="apron-card__header-title">
+    <div v-if="title || slots.title" class="apron-card__header-title">
       <slot name="title">{{ title }}</slot>
     </div>
     <slot />
-    <div v-if="extra || $slots.extra" class="apron-card__header-extra">
+    <div v-if="extra || slots.extra" class="apron-card__header-extra">
       <slot name="extra">{{ extra }}</slot>
     </div>
   </div>

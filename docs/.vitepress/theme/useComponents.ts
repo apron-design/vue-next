@@ -12,6 +12,7 @@ import { AdCascader } from '../../../src/components/Cascader'
 import { AdCheckbox } from '../../../src/components/Checkbox'
 import { AdCollapse, AdCollapseItem } from '../../../src/components/Collapse'
 import { AdDatePicker } from '../../../src/components/DatePicker'
+import { AdCalendar } from '../../../src/components/Calendar'
 import { AdSpace } from '../../../src/components/Space'
 import { AdSkeleton, AdSkeletonElement, AdSkeletonAvatar, AdSkeletonTitle, AdSkeletonParagraph, AdSkeletonButton, AdSkeletonImage } from '../../../src/components/Skeleton'
 import { AdRadio, AdRadioGroup } from '../../../src/components/Radio'
@@ -55,6 +56,8 @@ export function useComponents(app: App) {
   app.component('AdCollapse', AdCollapse)
   app.component('AdCollapseItem', AdCollapseItem)
   app.component('AdDatePicker', AdDatePicker)
+  app.component('AdCalendar', AdCalendar)
+  app.component('ad-calendar', AdCalendar)
   app.component('AdSpace', AdSpace)
   app.component('AdSkeleton', AdSkeleton)
   app.component('AdSkeletonElement', AdSkeletonElement)
